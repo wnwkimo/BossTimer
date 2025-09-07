@@ -1,0 +1,26 @@
+## Interface: 50400
+## Title: BossTimer
+## Notes: 記錄團隊首領戰的時間與成員資訊，支援測試模式與 JSON 匯出
+## Notes-zhTW: 記錄團隊首領戰的時間與成員資訊，支援測試模式與 JSON 匯出
+## Notes-zhCN: 记录团队首领战的时间与成员信息，支持测试模式与 JSON 导出
+## Author: ChatGPT + 王偉安
+## Version: 2.3
+## SavedVariables: BossTimerDB
+## OptionalDeps: Ace3
+
+# 核心模組
+Core.lua
+Utils.lua
+Database.lua
+
+# 事件與功能模組
+Events.lua
+Inspect.lua
+Commands.lua
+
+# UI 模組
+UI\Core.lua
+UI\RecordTab.lua
+UI\StatisticsTab.lua
+UI\SettingsTab.lua
+UI\MemberPopup.lua
